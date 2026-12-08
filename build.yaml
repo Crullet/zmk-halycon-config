@@ -19,7 +19,7 @@
  include:
    - board: halcyon_dongle//zmk
      shield: halcyon_elora_dongle mod_cirque_central
-     cmake-args: -DCONFIG_ZMK_STUDIO=y  -DEXTRA_DTC_OVERLAY_FILE=../config/cirque-speed.overlay
+     cmake-args: -DCONFIG_ZMK_STUDIO=y
      snippet: studio-rpc-usb-uart
    - board: halcyon_wireless//zmk
      shield: halcyon_elora_left mod_battery_lipo mod_display_epaper_mountain
