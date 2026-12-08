@@ -1,0 +1,14 @@
+#include <input/processors.dtsi>
+
+/*
+ * Cirque trackpad cursor speed
+ *
+ * 2 1 = 200% speed
+ * 3 2 = 150% speed
+ * 3 1 = 300% speed
+ */
+
+/*
+ * The trackpad listener override will go here
+ * once its node label is identified.
+ */
