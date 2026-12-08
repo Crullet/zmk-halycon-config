@@ -12,3 +12,7 @@
  * The trackpad listener override will go here
  * once its node label is identified.
  */
+
+&trackpad_listener {
+    input-processors = <&zip_xy_scaler 2 1>;
+};
