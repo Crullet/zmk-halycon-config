@@ -9,7 +9,7 @@
 #include <input/processors.dtsi>
 
 &trackpad_listener {
-    input-processors = <&zip_xy_scaler 4 1>;
+    input-processors = <&zip_xy_scaler 3 1>;
 };
 &mmv {
     x-input-code = <INPUT_REL_X>;
